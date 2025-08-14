@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f8f9fa;
+    color: #1a1a1a;
+    line-height: 1.6;
+}
+
+header {
+    background: #A50044; /* grená */
+    color: #00529F; /* azul */
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.logo {
+    width: 100px;
+    display: block;
+    margin: 0 auto 10px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: white;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.section-sobre, .section-jogadores, .section-contato {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.section-sobre h2, .section-jogadores h2, .section-contato h2 {
+    color: #A50044;
+    margin-bottom: 15px;
+    font-size: 2rem;
+    text-align: center;
+}
+
+.section-sobre p, .section-contato p {
+    font-size: 1.1rem;
+    text-align: center;
+}
+
+.galeria-jogadores {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.jogador-card {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+    width: 220px;
+    text-align: center;
+    padding: 15px;
+    transition: transform 0.3s ease;
+}
+
+.jogador-card:hover {
+    transform: scale(1.05);
+}
+
+.jogador-card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.jogador-card h3 {
+    color: #A50044;
+    margin-bottom: 5px;
+}
+
+footer {
+    background: #A50044;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 50px;
+    font-size: 0.9rem;
+}</style>
+    <title>Barcelona Futebol Clube</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header>
+        <img src="{{ url_for('static', filename='logo.png') }}" alt="Logo Barcelona FC" class="logo" />
+        <h1>Barcelona Futebol Clube</h1>
+        <nav>
+            <a href="#sobre">Sobre</a>
+            <a href="#jogadores">Jogadores</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <section id="sobre" class="section-sobre">
+        <h2>Sobre o Clube</h2>
+        <p>
+            Fundado em 1899, o Barcelona Futebol Clube é um dos times mais tradicionais e vencedores do mundo, conhecido pela sua filosofia de jogo ofensiva e formação de jovens talentos.
+        </p>
+    </section>
+
+    <section id="jogadores" class="section-jogadores">
+        <h2>Jogadores em Destaque</h2>
+        <div class="galeria-jogadores">
+            <div class="jogador-card">
+                <img src="{{ url_for('static', filename='messi.png') }}" alt="Lionel Messi" />
+                <h3>Lionel Messi</h3>
+                <p>Atacante</p>
+            </div>
+            <div class="jogador-card">
+                <img src="{{ url_for('static', filename='neymar.png') }}" alt="Neymar Junior" />
+                <h3>Neymar Junior</h3>
+                <p>Meio-campo</p>
+            </div>
+            <div class="jogador-card">
+                <img src="{{ url_for('static', filename='xavi.png') }}" alt="Xavi Hernández" />
+                <h3>Xavi Hernández</h3>
+                <p>Meio-campo</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="section-contato">
+        <h2>Contato</h2>
+        <p>Email: contato@barcelonafc.com</p>
+        <p>Telefone: +34 123 456 789</p>
+        <p>Endereço: Camp Nou, Barcelona, Espanha</p>
+    </section>
+
+    <footer>
+        <p>© 2025 Barcelona Futebol Clube - Todos os direitos reservados</p>
+    </footer>
+</body>
+</html>
+-
